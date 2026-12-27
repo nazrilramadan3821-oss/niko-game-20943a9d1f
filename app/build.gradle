@@ -6,7 +6,7 @@ android {
         applicationId 'niko.g20943a9d1f'
         minSdk 24
         targetSdk 34
-        versionCode 29972530
+        versionCode 29972533
         versionName '1.0'
     }
     // Kunci tetap per game (dibuat sekali oleh apk.yml) supaya APK baru bisa menimpa yang lama.
